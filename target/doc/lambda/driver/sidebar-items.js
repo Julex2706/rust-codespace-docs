@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"enum":["Kind","Outcome"],"fn":["deliver","splice_into"],"struct":["Action","Frame","Pending","Splice"]};

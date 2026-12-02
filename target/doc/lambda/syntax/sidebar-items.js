@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["MAX_LITERAL_NUMERAL"],"enum":["Open","ParseError"],"fn":["ascii","bad_end","char_literal","escape","expect","ident","number","parse","skip_ws","string_literal","unexpected"]};

@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["app","apps","builtin","church_numeral","constant","group","has_top_level_lam","lam","lams","list","string","unit","var","wrap"]};

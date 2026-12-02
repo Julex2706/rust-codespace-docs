@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["canon"],"struct":["Buf"]};

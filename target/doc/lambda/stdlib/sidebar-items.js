@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"constant":["ARITHMETIC","BOOLEANS","COMBINATORS","LISTS","PAIRS"]};

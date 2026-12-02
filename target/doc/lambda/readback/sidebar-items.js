@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"fn":["as_church_numeral","as_list","as_string"]};

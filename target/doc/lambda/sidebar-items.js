@@ -1,0 +1,1 @@
+window.SIDEBAR_ITEMS = {"mod":["api","ascii_io","build","canonical","display","driver","error","names","prelude","protocol","readback","spans","stdlib","subst","syntax","term","tokens"]};
